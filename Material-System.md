@@ -10,7 +10,7 @@
 
 # About Properties
 
- Both materials and object types hold properties relating to the things that are generated based on them. Properties can be set either when building the material or object type instance and those properties will be taken into account when/if the material or object types gets merged with another that has the same name, or afterwards for overriding properties of materials and object types that are already built and merged. (note: when doing this, make sure it doesn't break an important part of another mod)
+ Both materials and object types hold properties relating to the things that are generated based on them. Properties can be set either when building the material or object type instance and those properties will be taken into account when/if the material or object types gets merged with another that has the same name, or afterwards for overriding properties of materials and object types that are already built and merged (note: when doing this, make sure it doesn't break an important part of another mod).
 
 ## Builders
 
