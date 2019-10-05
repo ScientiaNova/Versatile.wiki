@@ -12,5 +12,5 @@
     * [[Item Types]]
     * [[Block Types]]
     * [[Fluid Types]]
-* [[Kotlin Extension]]
+* [[Kotlin Extensions]]
   * [[DSLs]]
