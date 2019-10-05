@@ -1,0 +1,3 @@
+# Overview
+
+ Group Materials are Materials that aren't meant to be used for generating items. They're mainly meant for tech mods to have chemical groups such as OH, CO3, SO4, etc. In their composition they should have materials that they get broken down to during electrolysis. They're a separate type of Material so that mods such as [Formula Tooltips](https://www.curseforge.com/minecraft/mc-mods/formula-tooltips) display them property in chemical formulas.
