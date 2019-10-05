@@ -16,4 +16,4 @@
 
 ## BlockState JSON Builder
 
- `buildBlockStateJson` is a property that holds a function that builds the blockstate JSON for the generated Block.
+ `buildBlockStateJson` is a property that holds a function that builds the blockstate JSON for the generated block.
