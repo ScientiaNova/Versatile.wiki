@@ -14,3 +14,5 @@
     * [[Fluid Types]]
 * [[Kotlin Extensions]]
   * [[DSLs]]
+  * [[Operator Functions]]
+  * [[Misc Utility Functions]]
