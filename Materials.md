@@ -8,30 +8,6 @@
 * [[Group Materials|Group-Materials]]
 * [[Transition Materials|Transition-Materials]]
 
-# Builders
-
- Although you could create a material object, set every property and build it, PixelLib provides a [DSL Builders](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/Builders.kt) for all the default types of materials and object types. Although it could be done in Java, it's definitely recommended to use Kotlin for this.
-
-**Java**
-```java
-BuildersKt.ingotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2, mat -> {
-	mat.setComposition(Arrays.asList(new MaterialStack(MaterialRegistry.IRON), new MaterialStack(MaterialRegistry.REDSTONE, 3)));
-	mat.setUnrefinedColor(0xF0F0F0);
-	mat.setMeltingTemperature(4000);
-	mat.setStandardBurnTime(500);
-	return Unit.INSTANCE;
-});
-```
-**Kotlin**
-```kotlin
-ingotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2) {
-    composition = listOf(MaterialStack(MaterialRegistry.IRON), MaterialStack(MaterialRegistry.REDSTONE, 3))
-    unrefinedColor = 0xF0F0F0
-    meltingTemperature = 4000
-    standardBurnTime = 500
-}
-```
-
 # Properties
 
  As previously mentioned, materials hold common properties for all items made from them. Properties can be set inside the builders and they will be taken into account when merging the material with another with the same name, or outside the builders, for overriding properties (note: when doing this, make sure it doesn't break an  important part of another mod). Although all the subclasses of Material do have some additional properties, most of them are in the regular Material class.
