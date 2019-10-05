@@ -1,12 +1,12 @@
 # Overview
 
  Materials are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items made from a certain, well, material. Although there is a regular form of [Material](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/Material.kt), it isn't really meant to be used for creating Material objects. Instead, you're supposed to create your own subclass or use one of the existing ones:
-* [[Dust Material|Dust-Materials]]
-* [Ingot Material](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/IngotMaterial.kt)
-* [Gem Material](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/GemMaterial.kt)
-* [Fluid Materials](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/FluidMaterial.kt)
-* [Group Materials](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/utility/GroupMaterial.kt)
-* [Transition Materials](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/utility/TransitionMaterial.kt)
+* [[Dust Materials|Dust-Materials]]
+* [[Ingot Materials|Ingot-Materials]]
+* [[Gem Materials|Gem-Materials]]
+* [[Fluid Materials|Fluid-Materials]]
+* [[Group Materials|Group-Materials]]
+* [[Transition Materials|Transition-Materials]]
 
 # Builders
 
