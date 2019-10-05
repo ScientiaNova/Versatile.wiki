@@ -8,9 +8,13 @@
  
  One of the main benefits of this system is compatibility. For example, if one mod adds Copper and another adds Rods, PixelLib will add Copper Rods if those 2 mods are present. Moreover, if two or more materials add a Material or Object Type with the same name, they will merged into one.
 
-# Builders
+# About Properties
 
- Both materials are object types that hold properties relating to the things that are generated based on them. Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds DSL builders for all the default types of materials and object types. Although it's doable in Java, it's really recommended to use Kotlin for this
+ Both materials and object types hold properties relating to the things that are generated based on them. Properties can be set either when building the material or object type instance and those properties will be taken into account when/if the material or object types gets merged with another that has the same name, or afterwards for overriding properties of materials and object types that are already built and merged.
+
+## Builders
+
+ Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds DSL builders for all the default types of materials and object types. Although it's doable in Java, it's really recommended to use Kotlin for this
 
 **Java**
 ```java
