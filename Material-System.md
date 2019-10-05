@@ -2,7 +2,7 @@
 
  One of the main features of PixelLib is its powerful, but simple-to-use material system. It's made up of 2 main components:
 * [[Materials]]
-* Object Types
+* [[Object Types|Object-Types]]
 
 ## Compatibility
  
