@@ -5,3 +5,6 @@
     * [[Dust Materials|Dust-Materials]]
     * [[Ingot Materials|Ingot-Materials]]
     * [[Gem Materials|Gem-Materials]]
+    * [[Fluid Materials|Fluid-Materials]]
+    * [[Group Materials|Group-Materials]]
+    * [[Transition Materials|Transition-Materials]]
