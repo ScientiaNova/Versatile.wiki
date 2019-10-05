@@ -10,7 +10,7 @@
 * instead of colons you use `to`, which can be a bit problematic since it is a default infix functions, meaning it might make debugging a bit difficult
 * when setting a compound you only need curly braces
 * arrays aren't made in literals (until Kotlin adds that feature)
-* there are no commans for separating lines
+* there are no commas for separating lines
 
 **JSON**
 ```json
