@@ -10,7 +10,7 @@
 
 # Properties
 
- As previously mentioned, materials hold common properties for all items made from them. Properties can be set inside the builders and they will be taken into account when merging the material with another with the same name, or outside the builders, for overriding properties (note: when doing this, make sure it doesn't break an  important part of another mod). Although all the subclasses of Material do have some additional properties, most of them are in the regular Material class.
+ Although all the subclasses of Material do have some additional properties, most of them are in the regular Material class.
 
 ## Name
 
