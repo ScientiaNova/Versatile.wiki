@@ -15,7 +15,7 @@
   * [[Utility]]
     * [[Generating Resources]]
     * [[Ore Generation]]
-    * [[Debugging]]
+    * [[Debug Commands]]
 * [[Kotlin Extensions]]
   * [[DSLs]]
   * [[Operator Functions]]
