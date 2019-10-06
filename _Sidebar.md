@@ -14,7 +14,7 @@
     * [[Fluid Types]]
   * [[Utility]]
     * [[Generating Resources]]
-    * [[World Generation]]
+    * [[Ore Generation]]
     * [[Debugging]]
 * [[Kotlin Extensions]]
   * [[DSLs]]
