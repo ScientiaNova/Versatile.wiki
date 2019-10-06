@@ -50,7 +50,7 @@ var ObjectType<*, *>.purity: Float
 
 ## Tag Name Builder
 
- `buildTagName` is a property that holds an extension function which takes a material for creating the name of the tag entry for the generated object.
+ `buildTagName` is a property that holds an extension function which takes a material for creating the resource location of the tag entry for the generated object.
 
 ## Color Function
 
