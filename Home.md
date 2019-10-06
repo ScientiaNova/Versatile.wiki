@@ -8,5 +8,5 @@
 1. Use [CurseMaven](https://github.com/Wyn-Price/CurseMaven)
 2. 1. Grab the JAR off of [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pixel-lib/files)
    2. Deobfuscate it using [BON](https://ci.tterrag.com/job/BON2/)
-   3. Add it to a file in your projectm such as `libs` (that is ignored by GitHub)
+   3. Add it to a file in your project such as `libs` (that is ignored by GitHub)
    4. Add it as a project dependency by adding `compile files("libs/pixellib-$mc_version-$lib_version-deobf.jar")` to your dependencies section in the `build.gradle` file
