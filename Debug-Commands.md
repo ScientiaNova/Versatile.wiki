@@ -1,35 +1,69 @@
 # Overview
 
  For making sure your items generated the they should have had, PixelLib provides 2 debug commands:
-* `/materialitem`
+* `/material`
+* `/objtype`
 * `/fluidcontainer`
 
-# /materialitem
+# /material
 
- The `/materialitem` command allows you to:
-* get the material of the held or specific item 
+ The `/material` command allows you to:
 
-`/materialitem material name` / `/materialitem <item> material name`
+* get the material of the held item
 
-* get the composition hierarchy of the material of the held or specific item
+```/material get```
 
-`/materialitem material hierarchy` / `/materialitem <item> material hierarchy`
+* get the material of a specific item
 
-* get the object type of the held or specific item
+```/material get <item>```
 
-`/materialitem type name` / `/materialitem <item> type name`
+* get the composition hierarchy of a material
 
-* get the item tag for the object type of the held or specific item
+```/material <material> hierarchy```
 
-`/materialitem type tag` / `/materialitem <item> type tag`
+* get the list of items made from a material
+
+```/material <material> items```
+
+* get the list of blocks made from a material
+
+```/material <material> blocks```
+
+* get the list of fluids made from a material
+
+```/material <material> fluids```
+
+# /objtype
+
+ The `/objtype` command allows you to:
+
+* get the object typeof the held item
+
+```/objtype get```
+
+* get the object type of a specific item
+
+```/objtype get <item>```
+
+* get the tag of an object type
+
+```/material <object type> tag```
+
+* get the list of items made from an object type
+
+```/material <object type> items```
+
+* get the list of blocks made from an object type
+
+```/material <object type> blocks```
+
+* get the list of fluids made from an object type
+
+```/material <object type> fluids```
+
 
 # /fluidcontainer
 
  The `/fluidcontainer` command allows you to
-* get the fluids inside a held fluid container
-
-`/fluidcontainer fluid`
-
-* get the properties of the fluids in the held fluid container
-
-`/fluidcontainer fluid properties`
+* get the fluids inside a held fluid container`/fluidcontainer fluid`
+* get the properties of the fluids in the held fluid container`/fluidcontainer fluid properties`
