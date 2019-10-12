@@ -12,36 +12,34 @@
 
  Both materials and object types hold properties relating to the things that are generated based on them. Properties can be set either when building the material or object type instance and those properties will be taken into account when/if the material or object types gets merged with another that has the same name, or afterwards for overriding properties of materials and object types that are already built and merged (note: when doing this, make sure it doesn't break an important part of another mod).
 
-## Builders
+## Building
 
- Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds DSL builders for all the default types of materials and object types. Although it's doable in Java, it's really recommended to use Kotlin for this.
+ Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds a Kotlin DSL builders for all the default types of materials and object types. Although it's doable in Java, there aren't any benefits to doing so, it's recommended that you just do it the regular way in Java.
 
 **Java**
 ```java
-BuildersKt.ingotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2, mat -> {
-	mat.setComposition(Arrays.asList(new MaterialStack(MaterialRegistry.IRON), new MaterialStack(MaterialRegistry.REDSTONE, 3)));
-	mat.setUnrefinedColor(0xF0F0F0);
-	mat.setMeltingTemperature(4000);
-	mat.setStandardBurnTime(500);
-	return Unit.INSTANCE;
-});
+IngotMaterial TEST = new IngotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2);
+TEST.setComposition(Arrays.asList(new MaterialStack(MaterialRegistry.IRON), new MaterialStack(MaterialRegistry.REDSTONE, 3)));
+TEST.setUnrefinedColor(0xF0F0F0);
+TEST.setMeltingTemperature(4000);
+TEST.setStandardBurnTime(500);
+TEST.build();
 
-BuildersKt.itemType("plate", mat -> mat instanceof IngotMaterial, type -> {
-	type.setBucketVolume(144);				
-	type.setColor(mat -> mat.getColor() | 0x010101);
-	return Unit.INSTANCE;
-});
+ItemType PLATE = new ItemType("plate", mat -> mat instanceof IngotMaterial)
+PLATE.setBucketVolume(144);				
+PLATE.setColor(mat -> mat.getColor() | 0x010101);
+PLATE.build();
 ```
 **Kotlin**
 ```kotlin
-ingotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2) {
+val TEST = ingotMaterial("example_material", MaterialRegistry.REGULAR, 0x0F0F0F, 2) {
     composition = listOf(MaterialStack(MaterialRegistry.IRON), MaterialStack(MaterialRegistry.REDSTONE, 3))
     unrefinedColor = 0xF0F0F0
     meltingTemperature = 4000
     standardBurnTime = 500
 }
 
-itemType("plate", { it is IngotMaterial }) {
+val PLATE = itemType("plate", { it is IngotMaterial }) {
     bucketVolume = 144
     color = { it.color or 0x010101 }
 }
