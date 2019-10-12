@@ -14,7 +14,7 @@
 
 ## Builders
 
- Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds DSL builders for all the default types of materials and object types. Although it's doable in Java, it's really recommended to use Kotlin for this
+ Although you could just create an instance, set all the properties one after another and build it, to make things look a bit nicer PixelLib adds DSL builders for all the default types of materials and object types. Although it's doable in Java, it's really recommended to use Kotlin for this.
 
 **Java**
 ```java
