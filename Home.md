@@ -4,7 +4,7 @@
 
 # Setting up the workspace
 
-  To get PixelLib into your dev environment, you're first going to need to [get Kottle into it](https://github.com/autaut03/kottle) (you don't have to change the TOML if you aren't using Kotlin for your main mod file) and then, since we don't have a Maven (please, anyone, I really need a Maven!), you're going to need to either:
+  To get PixelLib into your dev environment, you're first going to need to [get Kottle into it](https://github.com/autaut03/kottle) and then, since we don't have a Maven (please, anyone, I really need a Maven!), you're going to need to either:
 1. Use [CurseMaven](https://github.com/Wyn-Price/CurseMaven)
 2. 1. Grab the JAR off of [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pixel-lib/files)
    2. Deobfuscate it using [BON](https://ci.tterrag.com/job/BON2/)
