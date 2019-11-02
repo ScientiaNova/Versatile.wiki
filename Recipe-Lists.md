@@ -1,0 +1,2 @@
+# Overview
+ Recipe Lists, as the name suggests, are list of machine recipes of a certain type. Recipe Lists types are interconnected to a type of recipe and the corresponding type of recipe builder and every recipe list has a name and a maximum number of item and fluid inputs and outputs. They let you easily find, remove and add new recipes through [[Recipe Builders]].
