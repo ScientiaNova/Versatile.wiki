@@ -21,6 +21,7 @@
   * [[Recipe System]]
     * [[Recipe Lists]]
     * [[Recipe Builders]]
+    * [[Recipe Stacks]]
     * [[Recipes]]
   * [[GUI System]]
 * [[Kotlin Extensions]]
