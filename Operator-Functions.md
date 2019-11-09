@@ -23,8 +23,11 @@ for ((x, _, z) in listOf(vec1, vec2)) {
 
 # Stacks
 
- PixelLib adds destructuring for ItemStacks and FluidStacks.
+ PixelLib lets you easily create Item and Fluid Stacks adds destructure them.
 ```kotlin
+val itemStack1 = Items.COAL * 5
+val fluidStack1 = Fluids.LAVA * 420
+
 val (item, countI) = itemStack1
 val (fluid, countF) = fluidStack1
 ```
