@@ -1,6 +1,6 @@
 # Overview
 
- GUIs are probably one of the least fun parts of creating a machine. Luckily PixelLib adds a simple to use modular GUI system. It's based on the idea of having GUI Books. Every type of machine has a GUI Book, consisting of multiple GUI Pages, which themselves consist of multiple GUI Components.
+ GUIs are probably one of the least fun parts of creating a machine. Luckily PixelLib adds a simple to use modular GUI system, which can be put on top of anything (by default only JEI and machines). It's based on the idea of having GUI Books, consisting of multiple GUI Pages, which themselves consist of multiple GUI Components. What allows you to use them on top of anything is that what they're displaying is based on an `IMachineProperty` rather than a regular variable stored in a TE.
 
 # GUI Components
 
