@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Contributing]]
+
 * [[Material System]]
   * [[Materials]]
     * [[Dust Materials]]
@@ -28,5 +30,3 @@
   * [[DSLs]]
   * [[Operator Functions]]
   * [[Misc Utility Functions]]
-
-[[Contributing]]
