@@ -28,3 +28,5 @@
   * [[DSLs]]
   * [[Operator Functions]]
   * [[Misc Utility Functions]]
+
+[[Contributing]]
