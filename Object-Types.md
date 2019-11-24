@@ -1,58 +1,78 @@
 # Overview
-
  Object Types are one of the two main parts of the [[Material System]. They hold the common properties for all items/blocks/fluid of a certain type, such as Ingots, Nuggets, regular Blocks, etc.
 
-# Properties
+# Defaults
+ Although there realistically aren't different types of object types in the sense of inheritance, there a default combinations of properties commonly used for creating object types. As such these defaults have their own builders. This includes:
+ - Item Types - just generates an item
+ - Block Types - generates a block and block item
+ - Fluid Types - generates a fluid, fluid block and bucket
 
- Although the subclasses of Object Type do have special properties relating to what they're generating, there are a couple of properties that all of them share.
-
+# Parts
 ## Name
-
- The name is a property every Object Type must have. It's the main property used to set them apart from one another. If two or more Object Types have the same name, they will be merged into one.
-
-## Requirement
-
- The requirement is the condition that materials need to met for items of this type that are made from them will be generated.
-
-## Object Constructor
-
- The Object Constructor is the constructor for creating a corresponding object based on a material and this object type. All the default implementations have a default constructor.
-
-## Bucket Volume
-
- The Bucket Volume is the amount of milibuckets of fluid that objects of this type would take up if melted.
-
-## Type Tags
-
- Type Tags are strings that help you classify object types. They're used for filtering objects of a special object type.
+ The name is the only thing that sets object types apart from each other. If two object types have the same name, they will be merged into one.
 
 ## Index Blacklist
+ The index blacklist is list of all the color indices of the models generated from this object type that won't be colored.
 
- This is the blacklist of color indices in the model of this object that won't be colored with its material's color.
+## Properties
+ Aside from the those 2 things, object types don't really use regular field-based properties. Instead they use [[Properties]] stored in a map. PixelLib adds a plethora of object types properties, which have getters and setters in the material object class.
 
-## Extra Properties
+### Bucket Volume
+ The Bucket Volume is the amount of milibuckets items from the object type would melt down to.
 
- Extra Properties are a map of Strings and Objects meant for adding properties to existing materials that don't exist by default. This works really well with Kotlin's extension variables.
-```kotlin
-var ObjectType<*, *>.purity: Float
-    get() = (extraProperties["purity"] as? Float) ?: 1f
-    set(value) {
-        extraProperties["purity"] = value
-    }
-```
+### Registry Name Function
+ This is a function that takes a material and creates the base registry name used for generated items, blocks and fluids.
 
-## Registry Name Builder
+### Item Tag Name
+ This is the name of the tag for items generated from this object type.
 
- `buildRegistryName` is a property that holds an extension function which takes a material for building the registry name for the generated object.
+### Block Tag Name
+ This is the name of the tag for blocks generated from this object type.
 
-## Tag Name Builder
+### Fluid Tag Name
+ This is the name of the tag for fluids generated from this object type.
 
- `buildTagName` is a property that holds an extension function which takes a material for creating the resource location of the tag entry for the generated object.
+### Color Function
+ This is a function that gets the color used for coloring the generated objects from a material.
 
-## Color Function
+### Density Multiplier
+ Not much to be said here
 
- `color` is a property that holds a function which takes a material that creates the color that the generated object's model gets colored with.
+### Is Gas Function
+ This is a function which determines if the generated fluid is a gas based on its material.
 
-## Density Multiplier
+### Temperature Function
+ This is a function that determines the temperature of generated fluid based on the material.
 
- The Density Multiplier is a property meant to be used by tech mods, which affects the density of the generated object.
+### Single Texture Type
+ This means that everything generated from this object type will use only one texture.
+
+### Burn Time Function
+ This function gets the burn time for items generated from this time from a material.
+
+### Item Model Function
+ This functions creates the model JSON for items generated from this object type based on a material.
+
+### Block State JSON Function
+ This functions creates the block state JSON for blocks generated from this object type based on a material.
+
+### Item Constructor
+ This function is used for creating items based on the object type and a material.
+
+### Item Properties Function
+ This function gets the item properties used by generated items based on this object type and a material.
+
+### Block Constructor
+ This function is used for creating blocks based on the object type and a material.
+
+### Block Properties Function
+ This function gets the block properties used by generated blocks based on this object type and a material.
+
+### Fluid Pair Constructor
+ This function is used for creating pairs of flowing and still fluids based on the object type and a material.
+
+### Fluid Attributes Function
+ This function gets the fluid attributes builder used by generated items based on this object type and a material.
+
+### Type Priority
+ The Type Priority is a property that determines which object type becomes the main item type of a material when two are merged. The one with the higher priority becomes the main item type.
