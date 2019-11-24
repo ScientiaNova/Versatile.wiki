@@ -1,5 +1,4 @@
 # Overview
-
  Materials are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items/blocks/fluids made from a certain, well, material.
 
 # Defaults
@@ -12,20 +11,16 @@
  - Transition Materials - materials that just represent an element and can't exist by themselves
 
 # Parts
-
 ## Name
-
  Every material must have a name. It's the main thing used to distinguish materials from each other. Materials with the same name will be merged into the same one.
 
 ## Composition
  The composition determines which materials this one is made up of, whether it's in the sense of chemical compounds or alloys.
 
 ## Type Blacklist
-
  The Type Blacklist is a list of all the Object Types that items from this material won't be generated for.
 
-### Blacklist Inversion
-
+### Blaklist Inversion
  The `invertBlacklist` variable lets you turn the blacklist into a whitelist, so it only generates items for the object types inside it.
 
 ## Properties
