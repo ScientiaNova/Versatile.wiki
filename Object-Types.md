@@ -1,9 +1,6 @@
 # Overview
 
- Object Types are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items/blocks/fluid of a certain type, such as Ingots, Nuggets, regular Blocks, etc. The actual [Object Type](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/types/ObjectType.kt) class is abstract and needs to be subclassed for the type of object you want to generate. PixelLib has 3 default implementations for it:
-* [[Item Types]]
-* [[Block Types]]
-* [[Fluid Types]]
+ Object Types are one of the two main parts of the [[Material System]. They hold the common properties for all items/blocks/fluid of a certain type, such as Ingots, Nuggets, regular Blocks, etc.
 
 # Properties
 
