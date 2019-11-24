@@ -2,6 +2,15 @@
 
  Materials are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items/blocks/fluids made from a certain, well, material.
 
+# Defaults
+ Although there realistically aren't different types of materials in the sense of inheritance, there a default combinations of properties commonly used for creating materials. As such these defaults have their own builders. This includes:
+ - Dust Materials - materials that generate dusts
+ - Gem Materials - materials that generate gems and dusts
+ - Ingot Materials - materials that generate ingot-based things and dusts, and are usually alloys
+ - Fluid Materials - materials that just generate fluids
+ - Group Materials - materials that just represent chemical groups and aren't meant to have objects generated
+ - Transition Materials - materials that just represent an element and can't exist by themselves
+
 # Parts
 
 ## Name
@@ -105,12 +114,3 @@
 
 ### Main Item Type
  The Main Item Type is the Object Type used for generating the main items made from this material.
-
-# Defaults
- Although there realistically aren't different types of materials in the sense of inheritance, there a default combinations of properties commonly used for creating materials. As such these defaults have their own builders. This includes:
- - Dust Materials - materials that generate dusts
- - Gem Materials - materials that generate gems and dusts
- - Ingot Materials - materials that generate ingot-based things and dusts, and are usually alloys
- - Fluid Materials - materials that just generate fluids
- - Group Materials - materials that just represent chemical groups and aren't meant to have objects generated
- - Transition Materials - materials that just represent an element and can't exist by themselves
