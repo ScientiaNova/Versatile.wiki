@@ -1,32 +1,15 @@
 # Overview
 
- Materials are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items/blocks/fluids made from a certain, well, material. Although there is a regular form of [Material](https://github.com/EmosewaPixel/PixelLib/blob/master/src/main/java/com/emosewapixel/pixellib/materialsystem/materials/Material.kt), it isn't really meant to be used for creating Material objects. Instead, you're supposed to create your own subclass or use one of the existing ones:
-* [[Dust Materials|Dust-Materials]]
-* [[Ingot Materials|Ingot-Materials]]
-* [[Gem Materials|Gem-Materials]]
-* [[Fluid Materials|Fluid-Materials]]
-* [[Group Materials|Group-Materials]]
-* [[Transition Materials|Transition-Materials]]
+ Materials are one of the two main parts of the [[Material System|Material-System]]. They hold the common properties for all items/blocks/fluids made from a certain, well, material.
 
-# Properties
-
- Although all the subclasses of Material do have some additional properties, most of them are in the regular Material class.
+# Parts
 
 ## Name
 
- The name is a property every material must have. It's the main property used to distinguish materials from each other. Materials with the same name will be merged into the same materials.
+ Every material must have a name. It's the main thing used to distinguish materials from each other. Materials with the same name will be merged into the same one.
 
-## Texture Type
-
- Texture Types are strings that determine the folder to get the textures for the generated item if the object type for the item doesn't have the `SINGLE_TEXTURE_TYPE` tag.
-
-## Item Tier
-
- Item Tiers can be given to materials to allow mods that add tools to generate sets made from them.
-
-## Armor Material
-
- Armor Materials can be given to materials to allow mods that add armor to generate sets made from them.
+## Composition
+ The composition determines which materials this one is made up of, whether it's in the sense of chemical compounds or alloys.
 
 ## Type Blacklist
 
@@ -36,44 +19,98 @@
 
  The `invertBlacklist` variable lets you turn the blacklist into a whitelist, so it only generates items for the object types inside it.
 
-## Material Tags
+## Properties
+ Aside from the 4 things before this, materials don't really use regular field-based properties. Instead they use [[Properties]] stored inside of a map. PixelLib adds a plethora of material properties with getters and setters for them inside the material class.
 
- Material Tags are strings that help you classify materials. They're used for filtering materials that are special in one way or another.
+### Texture Type
+ Texture Types determine the folder of the textures for objects made from this material. This is only used if the Object Type doesn't use only a single texture.
 
-## Element
+### Color
+ The color is the RGB integer used for coloring all the objects made from the material.
 
- Elements (chemical elements and isotopes) can be assigned to materials. This property mainly exists for tech mods, so if you aren't making a tech mod, you can just ignore it. PixelLib has all the elements on the periodic table, as well as some of the most common isotopes for you to choose from, but you can also easily add your own.
+### Tier
+ The Tier is just a generic property used for easily creating other properties. Generally the tier is the same as the mining level of tools made from the material and one less than the harvest tier of blocks made from it.
 
-## Second Name
+### Item Tier
+ The Item Tier is the IItemTier used for creating tools from this material.
 
- Materials can be given a second name, so that they're also added to its tag. This exists for materials such as Aluminum/Aluminium, Tungstensteel/Tungsteel, etc.
+### Armor Tier
+ The Armor Tier is the IArmorTier used for creating armor from this material.
 
-## Standard Burn Time
+### Element
+ The Element is the chemical element that this material is a pure form of.
 
- The Standard Burn Time represents the amount of ticks for which 144mb worth of a Dust Material or 1b worth of a Fluid Material will burn in a furnace.
+### Second Name
+ The Second Name is another name for the material that's used in tags. This is for materials such as Aluminum/Aluminium, Tungstensteel/Tungsteel, etc.
 
-## Compound Type
+### Standard Burn Time
+ This is the burn time of an object made from this material that has the volume of 144mb.
 
- The Compound Type is an enum mainly used for tech mods. It's used to determine whether a material is an alloy or compound, so that its density can be properly calculate if necessary. The default is Compound for everything but Ingot Materials.
+### Compound Type
+ The Compound Type determines whether this material is an alloy or compound. This is used for determining realistic properties such as mass, density, etc. Unless you're making a realistic tech mod, don't worry about this.
 
-## Harvest Tier
+### Harvest Tier
+ The Harvest Tier determines the resistance, hardness and harvest level of blocks made from this material.
 
- The Harvest Tier of a material holds the main 3 properties for all the generated blocks made from it: 
-* hardness
-* resistance
-* harvest level
+### Density Multiplier
+ Not much to describe here.
 
-## Extra Properties
+### Processing Multiplier
+ The Processing Multiplier is the multiplier for the outputs of processing objects made from this material. E.g. how many items you'd ge when smelting an ore from this material.
 
- If you want to give existing materials a special property that isn't already in the mod, you can add it to the Extra Properties map. Using Kotlin's variable extensions, you can make them act as if they were regular properies
-```kotlin
-var Material.firstByproduct: Material
-    get() = extraProperties["byproduct"] as? Material ?: this
-    set(value) {
-        extraProperties["byproduct"] = value
-    }
-```
+### Refined Material
+ The Refined Material is the material you get when processing this one.
 
-## Density Multiplier
+### Fluid Temperature
+ The Fluid Temperature, in the case of materials that just have fluids is the temperature of the generated fluid and in the case of materials that also have items is the temperature at which items from this material melt. No fluids will be generated if the fluid temperature is 0.
 
- The density multiplier is meant to be used by tech mods to change up the generated density of a material
+### Boiling Temperature
+ The Boiling Temperature is just the temperature at which liquids made from this material boil. In most cases this doesn't do anything, but it's nice to have it if you're adding materials that are pure chemical elements.
+
+### Boiling Material
+ The Boiling Material is the material that a liquid made from this material turns into once it reaches the boiling temperature.
+
+### Unrefined Color
+ The Unrefined Color is the color of objects made from this material that aren't refined, such as ores.
+
+### Alpha
+ The Alpha is the transparency of this material. This is mostly used for fluids.
+
+### pH
+ The pH is simply the pH of fluids made from this material.
+
+### Block Compaction
+ The Block Compaction determines the shape of the recipe for blocks made from this material. If it's NONE then no block will be generated in the first place.
+
+### Transition Properties
+ The Transition Properties are used for material that by themselves shouldn't exist and instead should turn into another material after a certain amount. This property is mostly handy for generating realistic machine recipes. E.g. you can't just have Hydrogen (H), so you'd have 2 Hydrogen turn into Hydrogen Gas (H2) and the whole recipe would be balanced such that all the materials that have transition properties are converted.
+
+### Has Ore
+ This simply determines if the material should have an Ore generated.
+
+### Is Gas
+ This simply determines if the material's fluids are gases.
+
+### Simple Processing
+ This determines if the objects made from the materials can be processed in simple ways, such as smelting.
+
+### Rod Output Count
+ This determines how much Dust you get when processing a Rod. Of course, PixelLib doesn't add Rods, but this is here just so mods that do don't forget to keep this in mind.
+
+### Display Type
+ The Display Type is mainly used for mods that show the formula of materials, such as [Formula Tooltips](https://www.curseforge.com/minecraft/mc-mods/formula-tooltips). If a material just symbolizes a chemical group and isn't really sued for generating anything, use GROUP, otherwise use COMPOUND.
+
+### Has Dust
+ This determines whether Dust gets generated for this material.
+
+### Main Item Type
+ The Main Item Type is the Object Type used for generating the main items made from this material.
+
+# Defaults
+ Although there realistically aren't different types of materials in the sense of inheritance, there a default combinations of properties commonly used for creating materials. As such these defaults have their own builders. This includes:
+ - Dust Materials - materials that generate dusts
+ - Gem Materials - materials that generate gems and dusts
+ - Ingot Materials - materials that generate ingot-based things and dusts, and are usually alloys
+ - Fluid Materials - materials that just generate fluids
+ - Group Materials - materials that just represent chemical groups and aren't meant to have objects generated
+ - Transition Materials - materials that just represent an element and can't exist by themselves
