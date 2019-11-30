@@ -8,11 +8,10 @@
  - Ingot Materials - materials that generate ingot-based things and dusts, and are usually alloys
  - Fluid Materials - materials that just generate fluids
  - Group Materials - materials that just represent chemical groups and aren't meant to have objects generated
- - Transition Materials - materials that just represent an element and can't exist by themselves
 
 # Parts
-## Name
- Every material must have a name. It's the main thing used to distinguish materials from each other. Materials with the same name will be merged into the same one.
+## Names
+ Every material must have a name or few. It's the main thing used to distinguish materials from each other. Materials that share a name will be merged into the same one. The first name is used in the registry names and translation keys of generated objects and the rest are used for compatibility where one material has multiple names, e.g. Aluminum/Aluminium, Tungstensteel/Tungsteel, etc.
 
 ## Composition
  The composition determines which materials this one is made up of, whether it's in the sense of chemical compounds or alloys.
@@ -43,9 +42,6 @@
 
 ### Element
  The Element is the chemical element that this material is a pure form of.
-
-### Second Name
- The Second Name is another name for the material that's used in tags. This is for materials such as Aluminum/Aluminium, Tungstensteel/Tungsteel, etc.
 
 ### Standard Burn Time
  This is the burn time of an object made from this material that has the volume of 144mb.
