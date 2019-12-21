@@ -1,5 +1,5 @@
 # Overview
- [[Materials]] and [[Object Types]] don't use regular properties, nor can be inherited for adding extra properties, but instead hold a map of properties. This system allows for merging 2 materials or object types with the same name without breaking the second one due to being of different subclasses, it makes it so that individual instances hold less data, it lets you easily add in your own custom properties, all at the cost of not as much type-safety (due to type erasure).
+ [[Materials]] and [[Object Types]] don't use regular field-based properties, nor can be inherited for adding extra properties, but instead hold a map of properties. This system allows for merging 2 materials or object types with the same name without breaking the second one due to being of different subclasses, it makes it so that individual instances hold less data, it lets you easily add in your own custom properties, all at the cost of not as much type-safety (due to type erasure).
 
 # Parts
  Every property has:
