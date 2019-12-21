@@ -4,7 +4,7 @@
 # Parts
  Every property has:
  - a name in the form of a resource location. Properties with the same name get merged when merging materials, so in most cases you're better off using your mod id as the namespace. You should only use PixelLib's mod id for things that multiple mods use and have an agreed upon type, such byproducts.
- - a merge function the determines the value when merging 2 materials or object types with the same name
+ - a merge function that determines the value when merging 2 materials or object types with the same name
  - a predicate for determining what is a valid value for a property
  - a function for getting a default value
 
