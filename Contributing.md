@@ -1,11 +1,11 @@
 # Overview
 
- Although the base of PixelLib was created by only one person, from the very beginning it was intended to be a mod made by the community for the community. As such contributions in the form of Pull Requests, whether it's for fixing a bug, expanding upon a feature or digging into a whole new part of MC, are highly appreciated. However, to prevent everything from turning into a mess as best as possible, there are a couple of rules that need to be followed for a PR to be approved:
+ Although the base of Versatile was created by only one person, from the very beginning it was intended to be a mod made by the community for the community. As such contributions in the form of Pull Requests, whether it's for fixing a bug, expanding upon a feature or digging into a whole new part of MC, are highly appreciated. However, to prevent everything from turning into a mess as best as possible, there are a couple of rules that need to be followed for a PR to be approved:
 
 ## Make it readable
- There's no doubt that this is a big library and refactoring isn't too uncommon. As such, it's important to maintain readability, so we can easily understand what a piece of code in the case it needs to be changed. This doesn't mean you should comment everything out, instead make the code example itself. So, please:
+ There's no doubt that this is a big library and refactoring isn't too uncommon. As such, it's important to maintain readability, so we can easily understand what a piece of code does in the case it needs to be changed. This doesn't mean you should comment everything out, instead make the code explain itself. So, please:
  - properly name all your fields and functions. Don't just use short abbreviations, even if it is a local variable used in a small scope
- - don't the same chunk of code in multiple places. Use functions or properties with custom getters where it makes sense
+ - don't use the same chunk of code in multiple places. Use functions or properties with custom getters where it makes sense
  - don't have a bunch of chained function calls on one big line. Spread them across multiple lines, such that most things are visible
  - if a function returns nothing or an empty value if a predicate isn't met, do the check for if the predicate isn't met before the code that's run otherwise
 
